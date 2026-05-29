@@ -1,0 +1,2 @@
+git clone git@github.com:LORDths123/dotfiles.git
+bash dotfiles/restaurar.sh
