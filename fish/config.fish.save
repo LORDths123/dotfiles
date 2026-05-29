@@ -1,0 +1,10 @@
+&&&# Desativa o Fastfetch padrão do CachyOS antes de carregar o config deles
+set -g cachyos_fastfetch false
+
+# Agora carrega o config (ele vai ver que o fastfetch está 'false' e não vai abrir)
+source /usr/share/cachyos-fish-config/cachyos-config.fish
+
+# Roda apenas o SEU fastfetch personalizado
+if status is-interactive
+    fastfetch --config ~/.config/fastfetch/config.jsonc --logo ~/.config/fastfetch/pngs/ --logo-type chafa --logo-width 30 --logo-height 15 2>/dev/null
+end

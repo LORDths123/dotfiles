@@ -1,0 +1,11 @@
+[Desktop Entry]
+DefaultProfile=Nexus.profile
+
+[General]
+ConfigVersion=1
+
+[MainWindow]
+MenuBar=Disabled
+
+[Notification Messages]
+CloseAllEmptyTabs=false

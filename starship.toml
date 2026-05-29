@@ -1,0 +1,30 @@
+add_newline = false
+
+# Aqui eu troquei '$directory' por um espaço fixo para manter o desenho
+# E coloquei o '$directory' de verdade embaixo, antes do símbolo
+format = """
+[░▒▓](#1C1C1C)\
+[  ](bg:#1C1C1C fg:#1E90FF)\
+[𝓣](fg:#A9A9A9 bg:#1C1C1C)\
+[  ](bg:#1C1C1C)\
+[𝓗](fg:#A9A9A9 bg:#1C1C1C)\
+[ $git_branch$git_status ](fg:#000000 bg:#1C1C1C)\
+[𝓢](fg:#A9A9A9 bg:#1C1C1C)\
+[ $python ](fg:#000000 bg:#1C1C1C)\
+[](fg:#FF0000 bg:#1C1C1C)\
+[ ](bg:#1C1C1C)\
+[](fg:#1C1C1C) 
+$directory$character"""
+
+[character]
+success_symbol = " [ ](bold blue)"
+error_symbol = " [XEQUE   mate](bold red)"
+
+[directory]
+# Agora o diretório é livre! Ele aparece embaixo sem frescura
+style = "bold italic blue"
+truncation_length = 3
+truncation_symbol = "…/"
+# Removemos as substitutions para você não se perder nas pastas
+ 
+    #  Ubuntu:   Debian:   Arch Linux:   Fedora:   Linux Mint:   Manjaro:   Kali Linux:   Gentoo:   openSUSE:   CentOS:   Raspbian:   Elementary OS:   Pop!_OS:   Zorin OS:   Artix:   Void Linux:   NixOS:   Alpine Linux:   EndeavourOS:   Garuda Linux:   FreeBSD:   Red Hat:   Kernel Linux:   
